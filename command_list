@@ -1,0 +1,11 @@
+to see queue of job list
+squeue -u uqrprast
+
+running schism, need files inside the folder job
+sbatch run_schism.sh
+
+copy the PSCHISM to run
+cp /home/uqrprast/bin/pschism_BLD_STANDALONE_SH_MEM_COMM_TVD-VL_16_cpu /home/uqrprast/comp_tangliverpool_18g/
+
+to see the mirror output, checking finished or not yet
+tail -f outputs/mirror.out
